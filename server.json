@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.oasisapp/oasis",
+  "title": "Oasis",
+  "description": "Live net profit, multi-touch attribution, and creative analytics for Shopify brands and Meta ads.",
+  "version": "1.0.0",
+  "websiteUrl": "https://oasisapp.io",
+  "icons": [
+    {
+      "src": "https://dashboard.oasisapp.io/icons/oasis-tile-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://dashboard.oasisapp.io/icons/oasis-tile-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dashboard.oasisapp.io/mcp"
+    }
+  ]
+}
