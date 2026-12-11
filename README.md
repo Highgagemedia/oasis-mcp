@@ -9,7 +9,7 @@ Connect **Claude**, **ChatGPT**, **Claude Code**, **Cursor**, **Windsurf**, or *
 - **Authentication:** OAuth 2.1 + PKCE (`S256`), Dynamic Client Registration (RFC 7591), and Client ID Metadata Document (CIMD)
 - **Official MCP Registry:** `io.oasisapp/oasis` ([registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.oasisapp))
 - **Documentation:** [oasisapp.io/ai](https://oasisapp.io/ai)
-- **Pricing:** Included in Oasis (\$297/mo flat, or \$397/mo over 10,000 orders/mo — 30-day free trial, no credit card required)
+- **Pricing:** Included in Oasis ($297/mo flat, or $397/mo over 10,000 orders/mo — 30-day free trial, no credit card required)
 
 ---
 
